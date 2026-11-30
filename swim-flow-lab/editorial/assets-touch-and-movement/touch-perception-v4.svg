@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 278" role="img" aria-labelledby="title desc">
+<title id="title">実際の指と、動いたように感じた指</title>
+<desc id="desc">上段では、台に置いた指の皮膚だけを矢印の向きに引く。下段では、実際の指は台に置いたまま、曲がったように感じた位置を破線で示す。</desc>
+<defs><path id="finger" d="M91 88c-12 0-16-10-6-15 12-5 42-3 63-4 28-2 53-5 77-2 27 3 43 10 75 10h54v19h-61c-29 0-52-6-74-7-28-1-46 5-74 3Z"/><path id="table" d="M65 96h310"/></defs>
+<rect width="440" height="278" rx="14" fill="#fffaf1"/>
+<g font-family="sans-serif" fill="#173459" font-size="19" font-weight="700"><text x="22" y="32">実際の指：皮膚だけを引く</text><text x="22" y="160">感じ方：指が曲がったように感じる</text></g>
+<path d="M22 128h396" stroke="#d9d9ce"/>
+<g fill="#ffe2cc" stroke="#173459" stroke-width="2.5" stroke-linejoin="round"><use href="#finger"/><use href="#finger" y="134"/></g>
+<g fill="none" stroke="#173459" stroke-width="2"><use href="#table"/><use href="#table" y="134"/></g>
+<path d="M173 68q19-3 39-2" fill="none" stroke="#be5242" stroke-width="5" stroke-linecap="round"/>
+<path d="M175 51h40m-7-6 7 6-7 6" fill="none" stroke="#be5242" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M220 201c-35-8-52-18-73-26-21-8-40-8-56-4-8 2-12 8-5 13 16 10 40 12 63 18 18 5 29 14 49 18" fill="none" stroke="#be5242" stroke-width="2.5" stroke-dasharray="6 4"/>
+<g font-family="sans-serif" font-size="15" fill="#173459"><text x="81" y="255">実線＝実際の指</text><text x="230" y="255">破線＝感じた位置の例</text></g>
+</svg>
