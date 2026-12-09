@@ -834,11 +834,11 @@ footer{position:relative;z-index:1;background:var(--color-fill-solid);color:var(
       <h3 id="diving-202701-title">1月の飛び込み集中月間</h3>
       <p class="event-intro">マスターズ向けの飛び込み練習会を、1月に3回予定しています。</p>
       <dl class="event-details">
-        <dt>日程</dt><dd>1月12日（火）13:00〜<br>1月19日（火）11:00〜<br>1月26日（火）13:00〜<br><span class="note">終了時刻は決まり次第ご案内します。</span></dd>
+        <dt>日程</dt><dd>1月12日（火）13:00〜15:00<br>1月19日（火）11:00〜13:00<br>1月26日（火）13:00〜15:00</dd>
         <dt>会場</dt><dd>東京アクアティクスセンター</dd>
         <dt>開催条件</dt><dd>各回、開催日の1週間前までに5名のお申込みがあり、コースを確保できた場合に開催を確定します。</dd>
-        <dt>受付</dt><dd>申込受付は準備中です。受付開始は改めてご案内します。</dd>
-        <dt>参加費</dt><dd>決まり次第ご案内します。</dd>
+        <dt>受付</dt><dd><span data-diving-reception-status>12月9日（水）20:00から公式LINEで受付開始</span></dd>
+        <dt>参加費</dt><dd>各回3,850円（税込）／人・2時間</dd>
       </dl>
       <a class="pill solid" href="events/diving-202701.html">日程と開催条件を見る ↗</a>
     </div>
@@ -964,7 +964,7 @@ footer{position:relative;z-index:1;background:var(--color-fill-solid);color:var(
  <details open><summary>日時・会場と予約確定</summary><p>パーソナルアクアは掲載された枠・指定会場から選択します。トレーニング・ランニング・ウォーキングは、日時と場所の候補を送信いただき、実施可能な条件を相談して決めます。グループ・特別イベントは、主催者が指定する日時・会場で行います。</p><p>申込み控えの到着だけでは予約は確定しません。本人確認、実施条件の合意と必要な会場の確保後、公式LINEで確定をご案内します。</p></details>
  <details><summary>お支払い・体験・回数券</summary><p>掲載料金は税込・会場費込みです。水泳以外は初回体験をご用意しています。トレーニング回数券の有効期限は3か月。起算日や利用条件は購入前にご案内します。</p><p>新規のご予約は、確定から3日以内（72時間）、またはレッスン前日18時の早い方をお支払期限とします。前日18時以降に確定した場合は開始前までです。具体的な期限と支払方法は確定時にご案内します。既に個別にお約束している条件は、その内容を優先します。</p></details>
 
- <details><summary>グループ・特別イベント</summary><p>日時・会場・担当コーチ・対象・定員・参加費は開催ごとに指定します。申込期限、支払期限、参加者のキャンセル条件、主催者中止時の対応も開催案内に掲載します。個別レッスンの規定をそのまま適用するものではありません。</p><p>飛び込み練習会は開催案内から参加申込フォームへお進みください。フォーム送信だけでは予約確定・席の確保にはなりません。飛び込み練習会のお支払いは現金・銀行振込・PayPayに対応。キャンセルは前日まで受け付け、当日キャンセルは返金できません。参加可否とお支払いの詳細・予約確定は公式LINEでご案内します。</p></details>
+ <details><summary>グループ・特別イベント</summary><p>日時・会場・担当コーチ・対象・定員・参加費は開催ごとに指定します。申込期限、支払期限、参加者のキャンセル条件、主催者中止時の対応も開催案内に掲載します。個別レッスンの規定をそのまま適用するものではありません。</p><p>飛び込み練習会は、各開催案内に記載の申込方法でお申込みください。フォーム送信だけでは予約確定・席の確保にはなりません。飛び込み練習会のお支払いは現金・銀行振込・PayPayに対応。キャンセルは前日まで受け付け、当日キャンセルは返金できません。参加可否とお支払いの詳細・予約確定は公式LINEでご案内します。</p></details>
  <details><summary>問診・個人情報とご相談</summary><p>初回問診票とお申込み内容は、本人確認、レッスンの準備、予約・連絡のために利用します。回答済みの方は、変更した内容がある場合にお知らせください。体調など個別のご相談は公式LINEからご連絡ください。</p></details>
  </div></div>
 
@@ -2084,7 +2084,8 @@ document.querySelectorAll('#lesson-terms details').forEach(detail => detail.addE
 document.querySelector('a[href="#aqua-policy"]').addEventListener('click', () => { document.getElementById('aqua-policy').open = true; });
 </script><script>
 (()=>{const row=document.getElementById('policy-carousel');const buttons=[...document.querySelectorAll('[data-policy-step]')];const update=()=>{buttons[0].disabled=row.scrollLeft<=1;buttons[1].disabled=row.scrollLeft+row.clientWidth>=row.scrollWidth-2;};buttons.forEach(button=>button.addEventListener('click',()=>{const card=row.querySelector('.cancel-card');const gap=parseFloat(getComputedStyle(row).gap)||0;row.scrollBy({left:Number(button.dataset.policyStep)*(card.getBoundingClientRect().width+gap),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}));row.addEventListener('scroll',update,{passive:true});new ResizeObserver(update).observe(row);update();})();
-</script></body>
+</script><script src="assets/diving-january-reception.js?v=20261209"></script>
+</body>
 </html>
 
 
