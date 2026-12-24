@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f4f6fa"><link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/pace-180.png">
+<link rel="icon" href="./icons/pace-192.png">
+<meta name="apple-mobile-web-app-title" content="PACE NOTE">
+<meta name="description" content="泳法・距離・プールの長さと基準タイムから、25mごとの区間タイムと通過タイムを計算。目標速度を80〜100％で調整できます。"><title>MOVENSE | PACE NOTE — 泳ぐタイムを、練習の目安に。</title><link rel="stylesheet" href="styles.css?v=gauge-10"><link rel="stylesheet" href="deck.css?v=gauge-10"></head>
+<body>
+<header class="site-header"><a href="#" class="brand" aria-label="PACE NOTE ホーム"><svg width="36" height="26" viewBox="0 0 50 30" fill="#155be6" aria-hidden="true"><path d="M0 22Q10 12 22 18T47 13L44 21Q34 30 21 24T0 29ZM5 11Q15 1 27 7T50 2L48 9Q38 18 26 13T4 18Z"/></svg>PACE NOTE</a><a class="header-link" href="../">← MOVENSE</a></header>
+<main>
+ <section class="intro"><div><p class="eyebrow">SWIM FLOW LAB / TRAINING TOOLS</p><h1>そのタイムを、<br class="mobile-break">練習の目安に。</h1><p class="lead">泳法と目標タイムから、レースの通過と練習で目指す区間タイムを調べる。</p></div><div class="course-tag"><span class="pool-icon" aria-hidden="true">≋</span><div><strong>長水路 · 50mプール</strong><small>ペース表の計測条件</small></div></div></section>
+
+ <details id="pace-goals" hidden><summary>保存した練習目標 <span id="goal-count"></span></summary><p class="help">このブラウザーに保存した目標です。</p><div id="goal-list"></div></details>
+ <div id="goal-status" role="status"></div>
+
+ <div class="workspace">
+ <aside class="input-panel"><button type="button" id="open-settings" aria-expanded="false"><span class="setting-copy"><strong>自分のタイムを設定</strong><small id="setting-event">種目設定・距離・プールサイズ</small></span><span id="setting-time"></span></button><div class="form-content"><div class="panel-step"><span>01</span> 自分のタイムを設定</div>
+ <form id="pace-form" novalidate>
+ <fieldset><legend>種目</legend><div id="stroke-options" class="stroke-options"></div></fieldset>
+<fieldset class="course-picker"><legend>プールの長さ</legend>
+<div><button type="button" data-pool="LCM" aria-pressed="true">長水路 · 50m</button><button type="button" data-pool="SCM" aria-pressed="false">短水路 · 25m</button></div>
+</fieldset>
+ <div class="field-row"><label>距離<select id="event-distance" name="eventDistance"><option>読み込み中</option></select></label><label>対象<select id="sex" name="sex"><option>読み込み中</option></select></label></div>
+ <label class="time-label" for="race-time">基準タイム <small>自己ベスト・目標タイム・自分で決めた設定タイムのいずれかを入力</small></label>
+ <div class="time-input-wrap"><input id="race-time" name="raceTime" inputmode="decimal" value="1:00.00" autocomplete="off" aria-describedby="time-help time-error"></div><p id="time-help" class="help">例：60.00 または 1:00.00</p><div id="pace-examples" aria-label="基準タイムの例"></div><p id="time-error" class="error" role="alert" hidden></p>
+<div id="turn-settings" hidden>
+<label for="turn-gain">追加ターン1回の効果</label>
+<select id="turn-gain"></select>
+<p class="help">壁を使わずに泳ぐ場合と比べた時間差です。初期値の0.3秒速い設定は計算例です。自分の泳ぎに合わせて変更できます。</p>
+</div>
+ <button class="primary-button" type="submit">ペースを調べる <span aria-hidden="true">→</span></button>
+ </form>
+ <p class="input-note">基準タイムに合わせて、区間ごとの目安を表示します。</p>
+ <div class="mini-rule"><span aria-hidden="true">ⓘ</span><p>このツールはレースに近い速度を調べるものです。<strong>色別の有酸素トレーニング表とは異なります。</strong></p></div>
+ <details class="saved-block"><summary>保存した条件 <span id="saved-count">0</span></summary><div id="saved-list"></div></details>
+ </div></aside>
+ <section class="result-panel" aria-label="検索結果"><div id="loading" class="empty-state">タイムを読み込んでいます…</div><div id="result" aria-live="polite"></div><div id="extra-info"></div></section>
+ </div>
+ <div class="pool-tools">
+ <div class="pool-toolbar"><span id="offline-state" role="status">オフラインの準備中…</span><button type="button" id="install" hidden>インストール</button>
+ <details id="install-help"><summary>ホーム画面に追加</summary>
+ <p><b>iPhone・iPad</b>　Safariで共有ボタンを押し、「ホーム画面に追加」を選びます。「Webアプリとして開く」があればオンにして追加します。</p>
+ <p><b>Android</b>　Chromeのメニューから「ホーム画面に追加」または「アプリをインストール」を選びます。</p>
+ <p><b>パソコン</b>　ChromeやEdgeのアドレスバーにあるインストールアイコン、またはメニューから追加できます。</p>
+ <p>初回は通信できる場所で開き、「オフライン利用可」を確認してください。以降は通信がなくてもペース表・保存した条件を使えます。</p>
+ <p id="local-only" hidden>このURLは今の端末専用です。ほかの端末から利用するには、ウェブ公開後のURLを開いてください。</p></details></div>
+ <details id="privacy"><summary>保存データについて <span>このブラウザー内のみ</span></summary>
+ <p>保存した条件と練習目標は、この端末のブラウザーに残ります。入力したタイムや保存内容をサーバーに送信する機能はありません。URLをほかの人に教えても、保存内容は共有されません。</p>
+ <p><b>共用端末ではご注意ください。</b>同じブラウザーの同じプロフィールを使う人は、保存内容を見たり削除したりできます。共用時は保存を控えるか、利用後に各一覧から削除してください。</p>
+ <p>ほかの端末やブラウザーには同期されません。ホーム画面から開いた場合やサイトのアドレスが変わった場合も、保存先が別になることがあります。サイトデータを消すと記録とオフライン用のデータも消えます。</p></details>
+ </div>
+</main><footer><a href="#privacy">保存について</a><span>泳ぐ人と、教える人のための小さな道具。</span><span>目標の目安 / 記録はこの端末内のみ</span></footer>
+<div id="toast" role="status" hidden></div><script type="module" src="app.mjs?v=gauge-10"></script>
+
+<script type="module" src="./pwa.mjs"></script></body></html>
+

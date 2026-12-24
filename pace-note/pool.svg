@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" preserveAspectRatio="xMaxYMid slice">
+<defs>
+<linearGradient id="pool" x2=".8" y2="1"><stop stop-color="#015c91"/><stop offset=".6" stop-color="#009eaf"/><stop offset="1" stop-color="#55e4d4"/></linearGradient>
+<pattern id="tiles" patternUnits="userSpaceOnUse" width="48" height="48"><path d="M0 48V0H48" fill="none" stroke="#fff" stroke-opacity=".14"/></pattern>
+<pattern id="ripples" patternUnits="userSpaceOnUse" width="181" height="97"><g fill="none" stroke="#bcfff8" stroke-width="1.8" opacity=".26"><path d="M0 14Q45 12 59 36T125 31Q144 15 181 14M0 75Q21 78 42 59T93 63T144 66T181 75M18 0Q61 33 37 63L18 97M114 0Q150 39 112 81L114 97M170 0L147 15L155 51L130 75L170 97"/></g></pattern>
+<filter id="flow" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".012 .026" numOctaves="2" seed="9" result="a"/><feDisplacementMap in="SourceGraphic" in2="a" scale="42" xChannelSelector="R" yChannelSelector="G"/></filter>
+<g id="lane" fill="none"><path d="M-500 5H570" stroke="#00456c" opacity=".48" stroke-width="12"/><path d="M-500 0H570" stroke="#005671" stroke-width="10"/><path d="M-500 0H570" stroke="#e2ff5d" stroke-width="10" stroke-dasharray="6 1"/><path d="M-500 0H570" stroke="#f8ffff" stroke-width="10" stroke-dasharray="41 151"/><path d="M-500 0H570" stroke="#063e58" stroke-width="10" stroke-dasharray=".8 6.2" opacity=".55"/></g>
+</defs>
+<path fill="url(#pool)" d="M0 0H600V260H0z"/>
+<g transform="translate(435 130) rotate(-32)"><path fill="url(#tiles)" d="M-500 -450H600V450H-500z"/><path d="M-500 0H105M105 -35V35M-500 -150H105M105 -185V-115M-500 150H105M105 115V185" stroke="#004474" stroke-width="14" opacity=".67" filter="url(#flow)"/>
+<path d="M-500 -450H600V450H-500z" fill="url(#ripples)" filter="url(#flow)"/><use href="#lane" y="-225"/><use href="#lane" y="-75"/><use href="#lane" y="75"/><use href="#lane" y="225"/></g>
+</svg>
